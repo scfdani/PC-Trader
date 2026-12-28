@@ -1,0 +1,551 @@
+{
+ "stand": "2026-12-28",
+ "gruppen": [
+  {
+   "id": "taeglich",
+   "name": "Tägliche Aufgaben",
+   "kat": "Täglich",
+   "bis": "",
+   "lohn": "10 XP",
+   "aufgaben": [
+    {
+     "t": "Spiele 1 Partie in einem beliebigen FUT-Modus",
+     "n": 1,
+     "lohn": "10 XP"
+    },
+    {
+     "t": "Schieße 2 Tore in einem beliebigen FUT-Modus",
+     "n": 2,
+     "lohn": "10 XP"
+    }
+   ],
+   "taeglich": true
+  },
+  {
+   "id": "woche-1231",
+   "name": "Wochenaufgaben",
+   "kat": "Wöchentlich",
+   "bis": "2026-12-31",
+   "lohn": "1.000 XP",
+   "aufgaben": [
+    {
+     "t": "Schieße 10 Tore mit Spielern von Arsenal (Premier League)",
+     "n": 10,
+     "lohn": "400 XP"
+    },
+    {
+     "t": "Gewinne 10 Partien (Squad Battles ab Halbprofi, Rush, Rivals, Champions oder Live-Event)",
+     "n": 10,
+     "lohn": "400 XP"
+    },
+    {
+     "t": "Spiele 10 Partien in Squad Battles, Rush oder Rivals",
+     "n": 10,
+     "lohn": "400 XP"
+    },
+    {
+     "t": "Kaufe 10 Spieler per Sofortkauf auf dem Transfermarkt",
+     "n": 10,
+     "lohn": "400 XP"
+    },
+    {
+     "t": "Stelle 10 Spieler auf den Transfermarkt",
+     "n": 10,
+     "lohn": "400 XP"
+    }
+   ]
+  },
+  {
+   "id": "rush-1231",
+   "name": "Wöchentliche Rush-Punkte",
+   "kat": "Wöchentlich",
+   "bis": "2026-12-31",
+   "lohn": "100 PL-Barclaysmen-Token",
+   "aufgaben": [
+    {
+     "t": "Sammle 2.500 Rush-Punkte",
+     "n": 1,
+     "lohn": "20 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Sammle 10.000 Rush-Punkte",
+     "n": 1,
+     "lohn": "30 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Sammle 20.000 Rush-Punkte",
+     "n": 1,
+     "lohn": "40 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Sammle 25.000 Rush-Punkte",
+     "n": 1,
+     "lohn": "50 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Sammle 35.000 Rush-Punkte",
+     "n": 1,
+     "lohn": "60 PL-Barclaysmen-Token"
+    }
+   ]
+  },
+  {
+   "id": "ww-spoils",
+   "name": "Snowy Spoils",
+   "kat": "Promo",
+   "bis": "2027-01-01",
+   "lohn": "4x 85+ Gold-Spieler-Pack",
+   "aufgaben": [
+    {
+     "t": "Spiele 4 Partien",
+     "n": 4,
+     "lohn": "50 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Gewinne 2 Partien",
+     "n": 2,
+     "lohn": "50 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Bereite 5 Tore vor",
+     "n": 5,
+     "lohn": "Jubel"
+    },
+    {
+     "t": "Triff in 3 verschiedenen Partien",
+     "n": 3,
+     "lohn": "100 PL-Barclaysmen-Token"
+    }
+   ]
+  },
+  {
+   "id": "ww-cheer",
+   "name": "Festive Cheer",
+   "kat": "Promo",
+   "bis": "2027-01-01",
+   "lohn": "4x 84+ Gold-Spieler-Pack",
+   "aufgaben": [
+    {
+     "t": "Bereite 3 Tore vor",
+     "n": 3,
+     "lohn": "Ben Chilwell"
+    },
+    {
+     "t": "Schieße 5 Tore",
+     "n": 5,
+     "lohn": "Noel López de la Fuente"
+    },
+    {
+     "t": "Gewinne 2 Partien (Squad Battles ab Halbprofi, Rush, Rivals, Champions oder Live-Event)",
+     "n": 2,
+     "lohn": "Jubel"
+    },
+    {
+     "t": "Spiele 3 Partien",
+     "n": 3,
+     "lohn": "25 PL-Barclaysmen-Token, 250 XP"
+    }
+   ]
+  },
+  {
+   "id": "ww-evo",
+   "name": "Winter Wildcards Evolution Boost",
+   "kat": "Promo",
+   "bis": "2027-01-01",
+   "lohn": "2x 85+ Gold-Spieler-Pack, kosmetische Evolution",
+   "aufgaben": [
+    {
+     "t": "Triff mit einem Winter-Wildcards-Evolutionsspieler in 3 verschiedenen Partien",
+     "n": 3,
+     "lohn": "50 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Gewinne 3 Partien mit so einem Spieler in der Startelf",
+     "n": 3,
+     "lohn": "50 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Bereite mit so einem Spieler 3 Tore vor",
+     "n": 3,
+     "lohn": "25 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Spiele 3 Partien mit so einem Spieler in der Startelf",
+     "n": 3,
+     "lohn": "25 PL-Barclaysmen-Token"
+    }
+   ]
+  },
+  {
+   "id": "ww-blizzard",
+   "name": "Into the Blizzard",
+   "kat": "Promo",
+   "bis": "2027-01-01",
+   "lohn": "200 PL-Barclaysmen-Token, kosmetische Evolution",
+   "aufgaben": [
+    {
+     "t": "Triff in 15 verschiedenen Partien per Power-Schuss (Squad Battles ab Halbprofi, Rush, Rivals, Champions oder Live-Event)",
+     "n": 15,
+     "lohn": "80 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Kassiere in 10 verschiedenen Partien höchstens 3 Tore (Squad Battles ab Halbprofi, Rush, Rivals, Champions oder Live-Event)",
+     "n": 10,
+     "lohn": "75 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Triff in 20 verschiedenen Partien per Finesse-Schuss (Squad Battles ab Halbprofi, Rush, Rivals, Champions oder Live-Event)",
+     "n": 20,
+     "lohn": "75 PL-Barclaysmen-Token, kosmetische Evolution"
+    },
+    {
+     "t": "Bereite 25 Tore mit flachem Steilpass vor",
+     "n": 25,
+     "lohn": "40 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Schieße 25 Tore mit flachem, hartem Schuss",
+     "n": 25,
+     "lohn": "50 PL-Barclaysmen-Token, Evolution"
+    },
+    {
+     "t": "Bereite in 30 verschiedenen Partien mindestens 1 Tor vor",
+     "n": 30,
+     "lohn": "50 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Schieße 60 Tore",
+     "n": 60,
+     "lohn": "25 PL-Barclaysmen-Token"
+    }
+   ]
+  },
+  {
+   "id": "ww-login",
+   "name": "Winter Wildcards Daily Login",
+   "kat": "Promo",
+   "bis": "2027-01-01",
+   "lohn": "4x 84+ Gold-Spieler-Pack, kosmetische Evolution",
+   "aufgaben": [
+    {
+     "t": "Schließe die SBC „Winter Wildcards Daily Login“ 6-mal ab. Schon ab dem 1. Mal gibt es Zwischenbelohnungen",
+     "n": 6,
+     "lohn": "u. a. Matt Freese, Bradley Halliday und Token"
+    }
+   ]
+  },
+  {
+   "id": "ww-live",
+   "name": "Winter Wildcards Live-Event komplett",
+   "kat": "Promo",
+   "bis": "2027-01-01",
+   "lohn": "Rodrigo De Paul, kosmetische Evolution",
+   "aufgaben": [
+    {
+     "t": "Schließe „Snowball Brawl“ ab",
+     "n": 1,
+     "lohn": "50 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Schließe „Snowy Showoff“ ab",
+     "n": 1,
+     "lohn": "50 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Schließe „Silver Stars“ ab",
+     "n": 1,
+     "lohn": "50 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Schließe „Frozen Frenzy“ ab",
+     "n": 1,
+     "lohn": "50 PL-Barclaysmen-Token"
+    }
+   ]
+  },
+  {
+   "id": "ww-craft",
+   "name": "Winter Wildcards Crafting Upgrade",
+   "kat": "Promo",
+   "bis": "",
+   "lohn": "2x 85+ Gold-Spieler-Pack",
+   "aufgaben": [
+    {
+     "t": "Schließe die SBC „Winter Wildcards Crafting Upgrade“ bis zu 100-mal ab. Ab 10 Abschlüssen gibt es laufend Packs",
+     "n": 100,
+     "lohn": "15 Zwischenbelohnungen, zuletzt 84+ Spielerauswahl"
+    }
+   ],
+   "hinweis": "Läuft noch etwa 4 Wochen"
+  },
+  {
+   "id": "s3-play3",
+   "name": "Play 3",
+   "kat": "Saison",
+   "bis": "2027-01-14",
+   "lohn": "4x 85+ Gold-Spieler-Pack, 250 PL-Barclaysmen-Token",
+   "aufgaben": [
+    {
+     "t": "Spiele 3 Partien in einem beliebigen FUT-Modus",
+     "n": 3,
+     "lohn": "100 Coins"
+    }
+   ]
+  },
+  {
+   "id": "s3-start",
+   "name": "Willkommen bei den Barclaysmen",
+   "kat": "Saison",
+   "bis": "2027-01-14",
+   "lohn": "Premier-League-Startelf-Pack",
+   "aufgaben": [
+    {
+     "t": "Spiele 1 Partie",
+     "n": 1,
+     "lohn": "Coin-Boost: 500 für 5 Partien"
+    },
+    {
+     "t": "Spiele 3 Partien",
+     "n": 3,
+     "lohn": "Coin-Boost: 1.000 für 5 Partien"
+    },
+    {
+     "t": "Spiele 5 Partien",
+     "n": 5,
+     "lohn": "82+ Premier-League-Spieler-Pack"
+    }
+   ]
+  },
+  {
+   "id": "s3-fix",
+   "name": "Daily Fixings",
+   "kat": "Saison",
+   "bis": "2027-01-14",
+   "lohn": "10x 78+ Gold-Spieler-Pack",
+   "aufgaben": [
+    {
+     "t": "Spiele 3 Partien (Squad Battles ab Halbprofi, Rush, Rivals, Champions oder Live-Event)",
+     "n": 3,
+     "lohn": "5x 75-82 Gold-Spieler-Pack"
+    },
+    {
+     "t": "Spiele 5 Partien (Squad Battles ab Halbprofi, Rush, Rivals, Champions oder Live-Event)",
+     "n": 5,
+     "lohn": "5x 75-82 Gold-Spieler-Pack"
+    },
+    {
+     "t": "Spiele 7 Partien (Squad Battles ab Halbprofi, Rush, Rivals, Champions oder Live-Event)",
+     "n": 7,
+     "lohn": "10x 75-82 Gold-Spieler-Pack"
+    },
+    {
+     "t": "Spiele 10 Partien (Squad Battles ab Halbprofi, Rush, Rivals, Champions oder Live-Event)",
+     "n": 10,
+     "lohn": "10x 75-82 Gold-Spieler-Pack"
+    }
+   ]
+  },
+  {
+   "id": "s3-saison",
+   "name": "Saisonaufgabe",
+   "kat": "Saison",
+   "bis": "2027-01-14",
+   "lohn": "500 XP",
+   "aufgaben": [
+    {
+     "t": "Spiele 5 Partien in Squad Battles, Rivals oder Champions",
+     "n": 5,
+     "lohn": "200 XP"
+    },
+    {
+     "t": "Spiele 10 Partien in Squad Battles, Rivals oder Champions",
+     "n": 10,
+     "lohn": "200 XP"
+    },
+    {
+     "t": "Spiele 15 Partien in Squad Battles, Rivals oder Champions",
+     "n": 15,
+     "lohn": "200 XP"
+    },
+    {
+     "t": "Spiele 20 Partien in Squad Battles, Rivals oder Champions",
+     "n": 20,
+     "lohn": "200 XP"
+    },
+    {
+     "t": "Spiele 25 Partien in Squad Battles, Rivals oder Champions",
+     "n": 25,
+     "lohn": "200 XP"
+    }
+   ]
+  },
+  {
+   "id": "s3-whisker",
+   "name": "By a Whisker",
+   "kat": "Saison",
+   "bis": "2027-01-14",
+   "lohn": "Drogba (Leihe), 300 PL-Barclaysmen-Token",
+   "aufgaben": [
+    {
+     "t": "Schieße mindestens 3 Tore in einer Partie mit einem ST auf seiner Position im PL-Barclaysmen-Live-Event",
+     "n": 1,
+     "lohn": "100 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Schieße 22 Tore mit mindestens 2 Engländern in der Startelf im PL-Barclaysmen-Live-Event",
+     "n": 22,
+     "lohn": "100 PL-Barclaysmen-Token, Abzeichen"
+    },
+    {
+     "t": "Spiele 10 Partien mit mindestens 1 Chelsea-Spieler in der Startelf im PL-Barclaysmen-Live-Event",
+     "n": 10,
+     "lohn": "100 PL-Barclaysmen-Token"
+    }
+   ]
+  },
+  {
+   "id": "s3-under",
+   "name": "Barclaysmen Underdogs",
+   "kat": "Saison",
+   "bis": "2027-01-14",
+   "lohn": "Defoe (Leihe), 300 PL-Barclaysmen-Token",
+   "aufgaben": [
+    {
+     "t": "Schieße 5 Tore mit einem Engländer im PL-Barclaysmen-Live-Event",
+     "n": 5,
+     "lohn": "100 PL-Barclaysmen-Token, Trikot, Abzeichen"
+    },
+    {
+     "t": "Bereite 1 Tor mit einem Nigerianer vor im PL-Barclaysmen-Live-Event",
+     "n": 1,
+     "lohn": "100 PL-Barclaysmen-Token, Trikot, Abzeichen"
+    },
+    {
+     "t": "Spiele 10 Partien mit mindestens 1 Norweger in der Startelf im PL-Barclaysmen-Live-Event",
+     "n": 10,
+     "lohn": "100 PL-Barclaysmen-Token, Trikot, Abzeichen"
+    }
+   ]
+  },
+  {
+   "id": "s3-devils",
+   "name": "Red Devils Resurgence",
+   "kat": "Saison",
+   "bis": "2027-01-14",
+   "lohn": "Ferdinand (Leihe), 300 PL-Barclaysmen-Token",
+   "aufgaben": [
+    {
+     "t": "Schieße 5 Tore mit einem Portugiesen im PL-Barclaysmen-Live-Event",
+     "n": 5,
+     "lohn": "100 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Bereite 3 Tore mit einem Engländer vor im PL-Barclaysmen-Live-Event",
+     "n": 3,
+     "lohn": "100 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Spiele 10 Partien mit mindestens 1 Spieler von Manchester United (Männer) in der Startelf im PL-Barclaysmen-Live-Event",
+     "n": 10,
+     "lohn": "100 PL-Barclaysmen-Token"
+    }
+   ]
+  },
+  {
+   "id": "s3-blues",
+   "name": "London Blues",
+   "kat": "Saison",
+   "bis": "2027-01-14",
+   "lohn": "Lampard (Leihe), 300 PL-Barclaysmen-Token",
+   "aufgaben": [
+    {
+     "t": "Bereite 2 Tore per Steilpass mit einem Engländer vor im PL-Barclaysmen-Live-Event",
+     "n": 2,
+     "lohn": "100 PL-Barclaysmen-Token"
+    },
+    {
+     "t": "Spiele 10 Partien mit mindestens 1 Chelsea-Spieler (Männer) in der Startelf im PL-Barclaysmen-Live-Event",
+     "n": 10,
+     "lohn": "100 PL-Barclaysmen-Token, Abzeichen"
+    },
+    {
+     "t": "Schieße 5 Tore mit einem Franzosen im PL-Barclaysmen-Live-Event",
+     "n": 5,
+     "lohn": "100 PL-Barclaysmen-Token"
+    }
+   ]
+  },
+  {
+   "id": "s3-sweat1",
+   "name": "Holiday Sweater Stufe 1",
+   "kat": "Saison",
+   "bis": "2027-01-14",
+   "lohn": "Trikot, 100 XP",
+   "aufgaben": [
+    {
+     "t": "Gewinne 3 Partien im Trikot der Stufe 1",
+     "n": 3,
+     "lohn": "50 XP"
+    },
+    {
+     "t": "Schieße 3 Tore im Trikot der Stufe 1",
+     "n": 3,
+     "lohn": "50 XP"
+    },
+    {
+     "t": "Spiele 3 Partien im Trikot der Stufe 1",
+     "n": 3,
+     "lohn": "50 XP"
+    }
+   ]
+  },
+  {
+   "id": "s3-sweat2",
+   "name": "Holiday Sweater Stufe 2",
+   "kat": "Saison",
+   "bis": "2027-01-14",
+   "lohn": "Trikot, 100 XP",
+   "aufgaben": [
+    {
+     "t": "Gewinne 3 Partien im Trikot der Stufe 2",
+     "n": 3,
+     "lohn": "50 XP"
+    },
+    {
+     "t": "Schieße 3 Tore im Trikot der Stufe 2",
+     "n": 3,
+     "lohn": "50 XP"
+    },
+    {
+     "t": "Spiele 3 Partien im Trikot der Stufe 2",
+     "n": 3,
+     "lohn": "50 XP"
+    }
+   ]
+  },
+  {
+   "id": "s3-sweat3",
+   "name": "Holiday Sweater Stufe 3",
+   "kat": "Saison",
+   "bis": "2027-01-14",
+   "lohn": "84+ Gold-Spieler-Pack, 350 XP",
+   "aufgaben": [
+    {
+     "t": "Gewinne 3 Partien im Trikot der Stufe 3",
+     "n": 3,
+     "lohn": "50 XP"
+    },
+    {
+     "t": "Schieße 3 Tore im Trikot der Stufe 3",
+     "n": 3,
+     "lohn": "50 XP"
+    },
+    {
+     "t": "Spiele 3 Partien im Trikot der Stufe 3",
+     "n": 3,
+     "lohn": "50 XP"
+    }
+   ]
+  }
+ ]
+}
